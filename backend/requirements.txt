@@ -1,0 +1,8 @@
+Flask
+flask-cors
+snscrape
+textblob
+scikit-learn
+numpy
+pandas
+mysql-connector-python
